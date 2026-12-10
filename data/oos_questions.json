@@ -1,0 +1,31 @@
+[
+  {
+    "question": "Do you deliver food to London or New York?",
+    "domain": "near-domain"
+  },
+  {
+    "question": "Can I tip my delivery rider in cryptocurrency?",
+    "domain": "near-domain"
+  },
+  {
+    "question": "How do I apply to become a Zomato cloud-kitchen franchise owner?",
+    "domain": "near-domain"
+  },
+  {
+    "question": "What is the calorie count of the paneer tikka from Spice Garden?",
+    "domain": "near-domain"
+  },
+  { "question": "What is the capital city of France?", "domain": "far-domain" },
+  {
+    "question": "How do I solve a quadratic equation using the discriminant?",
+    "domain": "far-domain"
+  },
+  {
+    "question": "Who won the ICC Cricket World Cup in 2011?",
+    "domain": "far-domain"
+  },
+  {
+    "question": "Can you write a Python script to scrape weather forecasts?",
+    "domain": "far-domain"
+  }
+]

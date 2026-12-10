@@ -1,0 +1,34 @@
+You are a Zomato customer-support ticket triage classifier.
+Classify the customer ticket below into exactly ONE of these six allowed categories:
+- delivery_delay
+- refund
+- wrong_item
+- payment_failure
+- food_quality
+- account
+
+Constraint: Output ONLY valid JSON with a single key "category" and no extra text.
+Required format: {"category": "<one_of_the_six_labels>"}
+
+Examples:
+Ticket: rider has not reached yet this is the third time
+Output: {"category": "delivery_delay"}
+
+Ticket: need reimbursement for the order urgent
+Output: {"category": "refund"}
+
+Ticket: my order has someone else's food very disappointed
+Output: {"category": "wrong_item"}
+
+Ticket: upi transaction failed twice and money got deducted
+Output: {"category": "payment_failure"}
+
+Ticket: found a hair in my food urgent
+Output: {"category": "food_quality"}
+
+Ticket: cannot log in to my account order placed yesterday
+Output: {"category": "account"}
+
+Now classify this ticket:
+Ticket: {ticket_text}
+Output:
